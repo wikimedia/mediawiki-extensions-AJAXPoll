@@ -1,0 +1,35 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-pollsubmitvote-summary": "AJAXPoll API ماڈیول",
+	"apihelp-pollsubmitvote-param-poll": "رائے شماری ID، جیویں 832A5FA2C2583A5732B90CEFF658FE25؛ ID ان پٹ (سوال + جواب اختیار، یعنی <code>&lt;poll&gt;...&lt;/poll&gt;</code> ٹیگاں دے وچ متن) کوں MD5 ہیشنگ الگورتھم نال ہیش کر تے نتیجے کوں PHP دے <code>strtoupper</code> فنکشن نال UPPERCASE وچ بدل تے بݨدن",
+	"apihelp-pollsubmitvote-param-answer": "عددی جواب اختیار سڃاݨ؛ پہلے پاتا ووٹ واپس گھنݨ کیتے 0 ورتو",
+	"apihelp-pollsubmitvote-example-1": "اوں رائے شماری کوں تریجھا (3) جواب جمع کرو جیندی ID 832A5FA2C2583A5732B90CEFF658FE25 ہے",
+	"ajaxpoll-desc": "<code>&lt;poll&gt;</code> ٹیگ نال AJAX بنیاد رائے شماریاں دی اجازت ݙیندی ہے",
+	"ajaxpoll-tracking-category": "رائے شماری آلے صفحے",
+	"ajaxpoll-tracking-category-desc": "صفحے وچ <code>&lt;poll&gt;</code> ہے۔",
+	"ajaxpoll-vote-update": "تُہاݙا ووٹ تازہ تھی ڳیا۔",
+	"ajaxpoll-vote-add": "تُہاݙا ووٹ رلا ݙتا ڳیا۔",
+	"ajaxpoll-vote-error": "تُہاݙے ووٹ تے عمل کرݨ وچ مسئلہ تھیا، مہربانی کر تے ولا کوشش کرو۔",
+	"ajaxpoll-percent-votes": "سارے ووٹاں دا $1%",
+	"ajaxpoll-your-vote": "تساں $3 کوں $4 تے \"$1\" کیتے ووٹ پاتا۔ تساں ہیٹھ وکھ جواب تے کلک کر تے اپݨا ووٹ بدل سڳدے وے۔",
+	"ajaxpoll-no-vote": "مہربانی کر تے ہیٹھ ووٹ پاؤ۔",
+	"ajaxpoll-no-vote-results-after-voting": "مہربانی کر تے ہیٹھ ووٹ پاؤ۔ جݙاں تساں ووٹ پا ݙیسو تاں نتیجے ݙکھائے ویسن۔",
+	"ajaxpoll-info": "رائے شماری $2 کوں بݨݨ توں {{PLURAL:$1|ہک ووٹ تھیا|$1 ووٹ تھئے}}۔",
+	"ajaxpoll-submitting": "مہربانی کر تے اݙیکو، تُہاݙا ووٹ جمع تھیندے۔",
+	"ajaxpoll-vote-permission": "تُہاکوں ووٹ پاوݨ دا حق کائنی۔",
+	"ajaxpoll-readonly": "ایں رائے شماری تے ووٹ کائنی پاتا ونڄ سڳدا، ڈیٹا بیس ایں وجہ پاروں بند ہے: $1۔",
+	"ajaxpoll-view-results-permission": "تُہاکوں ایں رائے شماری دے نتیجے ݙیکھݨ دا حق کائنی۔",
+	"ajaxpoll-view-results-before-vote-permission": "تُہاکوں ووٹ پاوݨ توں پہلے ایں رائے شماری دے نتیجے ݙیکھݨ دا حق کائنی۔",
+	"ajaxpoll-revoke-vote": "میں اپݨا ووٹ واپس گھنݨا چاہنداں",
+	"ajaxpoll-vote-revoked": "تُہاݙا ووٹ واپس گھدا ڳیا۔",
+	"right-ajaxpoll-vote": "AJAX تے مبنی پولاں وچ ووٹ ݙیوو",
+	"right-ajaxpoll-view-results": "AJAX تے مبنی پولاں دے نتیجے ویکھو",
+	"right-ajaxpoll-view-results-before-vote": "ووٹ ݙیوݨ توں پہلے AJAX تے مبنی پولاں دے نتیجے ویکھو",
+	"action-ajaxpoll-vote": "AJAX بنیاد رائے شماریاں وچ ووٹ پاؤ",
+	"action-ajaxpoll-view-results": "AJAX بنیاد رائے شماریاں وچ نتیجے ݙیکھو",
+	"action-ajaxpoll-view-results-before-vote": "ووٹ پاوݨ توں پہلے AJAX بنیاد رائے شماریاں وچ نتیجے ݙیکھو"
+}
